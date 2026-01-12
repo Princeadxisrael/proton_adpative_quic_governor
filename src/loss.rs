@@ -4,7 +4,6 @@ pub enum LossStats {
    Unknown,
     // Packet loss likely caused by network congestion
     LikelyNetwork,
-
     // Packet loss likely caused by the sender's kernel
     LikelyKernel,
 
